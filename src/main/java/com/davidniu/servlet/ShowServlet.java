@@ -11,7 +11,7 @@ public class ShowServlet extends HttpServlet {
     @Override
     public void doGet(HttpServletRequest req, HttpServletResponse resp)
             throws ServletException, IOException {
-        resp.setContentType("text/html;charset=UTF-8");
+       //resp.setContentType("text/html;charset=UTF-8");
        resp.getWriter().write("你好啊,世界！");
     }
 

@@ -15,7 +15,10 @@ public class CharacterEncodingFilter implements Filter {
             throws java.io.IOException, javax.servlet.ServletException {
         request.setCharacterEncoding(encoding);
         response.setCharacterEncoding(encoding);
-        chain.doFilter(request, response);
+        response.setContentType("text/html;charset=utf-8");
+        System.out.println("CharacterEncodingFilter doFilter before");
+        chain.doFilter(request, response);//让程序继续 否则就停止了
+        System.out.println("CharacterEncodingFilter doFilter after");
     }
 
     @Override
