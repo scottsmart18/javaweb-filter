@@ -27,7 +27,22 @@
         <servlet-name>ShowServlet</servlet-name>
         <url-pattern>/servlet/show</url-pattern>
     </servlet-mapping>
-
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.davidniu.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/servlet/login</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>LoginoutServlet</servlet-name>
+        <servlet-class>com.davidniu.servlet.LoginoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginoutServlet</servlet-name>
+        <url-pattern>/servlet/loginout</url-pattern>
+    </servlet-mapping>
     <filter>
         <filter-name>CharacterEncodingFilter</filter-name>
         <filter-class>com.davidniu.filter.CharacterEncodingFilter</filter-class>
@@ -36,5 +51,16 @@
         <filter-name>CharacterEncodingFilter</filter-name>
         <url-pattern>/servlet/*</url-pattern>
     </filter-mapping>
-
+    <filter>
+        <filter-name>SysFilter</filter-name>
+        <filter-class>com.davidniu.filter.SysFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>SysFilter</filter-name>
+        <url-pattern>/sys/*</url-pattern>
+    </filter-mapping>
+    <!-- 配置监听器 -->
+    <listener>
+        <listener-class>com.davidniu.listener.OnlineCountListener</listener-class>
+    </listener>
 </web-app>
